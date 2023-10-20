@@ -1,4 +1,4 @@
 Welcome to the moyoECG wiki!
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/632fc16b-e7de-4fd9-a190-11dd90895c32)
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/9e94a24d-218e-402f-a5e0-6a4a21cad41f)
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/53a5c880-abc5-4374-8c76-9a8503e81046)
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/0c0c1041-f50a-4114-ac66-b5240e0fc657)
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/20c3ecb7-1f11-4522-b759-b003a177c371)
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/b7a7ab55-c2ca-445c-9417-95a0378c18a1)
