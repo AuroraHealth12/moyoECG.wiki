@@ -10,7 +10,7 @@ Tech stack
 
 PROPOSED API MODEL 
 
-![API ](https://github.com/AuroraHealth12/moyoECG/assets/142400822/0fafd1b0-fd19-4eff-90e9-9e53ae13f820)
+![API](https://github.com/AuroraHealth12/moyoECG/assets/142400822/7154e259-18c1-4eec-91ff-5c3f71434a02)
 
 
 Hardware Components 
