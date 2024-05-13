@@ -7,8 +7,6 @@ Hardware Components
 ![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/43f9c36c-90cd-475d-a2e7-d02a863010c6)
 
 
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/40f29a3b-7193-4c01-88e2-75688125c09f)
-
 
 Real life use images of the device: 
 
