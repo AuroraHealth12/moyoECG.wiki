@@ -4,7 +4,9 @@ Welcome to the moyoECG wiki!
 
 Hardware Components 
 
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/43f9c36c-90cd-475d-a2e7-d02a863010c6)
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/00fd6731-e668-42c2-9041-4d18f2f800ed)
+
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/5a6c6f1a-3722-42c1-af5f-f8013847c942)
 
 Shchematics 
 
@@ -12,7 +14,7 @@ Shchematics
 
 ![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/ee2a27d5-7056-4173-a5b7-acc43806f97c)
 
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/ce635a6b-ba1d-4529-9fe0-7a23d359c704)
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/2682d8a4-58ee-4e82-b5a0-28c32cb0b32a)
 
 
 Real life use images of the device: 
