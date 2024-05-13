@@ -15,9 +15,6 @@ Hardware Components
 
 Shchematics 
 
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/8d53b842-10b4-42b4-a9c9-63cb57fda566)
-
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/ee2a27d5-7056-4173-a5b7-acc43806f97c)
 
 ![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/2682d8a4-58ee-4e82-b5a0-28c32cb0b32a)
 
