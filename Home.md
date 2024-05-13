@@ -34,21 +34,8 @@ How we will implement AI: The MoyoECG software will employ models tailored for b
 
 ![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/340409de-7abb-4687-aaf4-3b4f4f4017db)
 
+Below is a table demonstrating our proposed API model to capture the data above: 
+
+![Screenshot 2024-05-13 at 12 07 28](https://github.com/AuroraHealth12/moyoECG/assets/142400822/d08fb0bc-fe33-4d5e-bd6a-1ac993e8a425)
 
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
-Used by | URL of Web API 1 | Description
--- | -- | --
-Android APP | /user/register | Receive user information including mobile number and password, and store them in a database
-  | /user/login | Receive mobile number and password from Android APP,determine the correctness and return the authentication result
-  | /user/ecgsegment | Receive 30 s ECG data, analyze it using the ECG classiﬁcationalgorithm, save the data and the analysis results in a database,and send a notiﬁcation to the web application
-  | /user/ecgdiagnosis | Provide the ECG diagnosis requested by the Android APP.
-  | /doc/login | Receive the doctor’s username and password from the web browser, and determine the validity
-Web application of ECG diagnosis | /doc/userinfo | Transmit the requested user’s personal information to the web browser
-  | /doc/ecgsegment | Transmit the requested 30 s ECG data to the web browser.
-  | /doc/ecganalysis | Receive the doctor’s diagnosis, save it in a database and send anotiﬁcation to the Android APP
-
-</html>
