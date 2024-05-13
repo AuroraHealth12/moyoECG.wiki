@@ -7,9 +7,10 @@ Tech stack
 
 ![Tech stack ](https://github.com/AuroraHealth12/moyoECG/assets/142400822/dbeb4cdc-4786-45b8-b251-b743cd5a4edc)
 
-Below is a table demonstrating our proposed API model to capture the data above: 
 
-![Screenshot 2024-05-13 at 12 07 28](https://github.com/AuroraHealth12/moyoECG/assets/142400822/d08fb0bc-fe33-4d5e-bd6a-1ac993e8a425)
+PROPOSED API MODEL 
+
+![API ](https://github.com/AuroraHealth12/moyoECG/assets/142400822/0fafd1b0-fd19-4eff-90e9-9e53ae13f820)
 
 
 Hardware Components 
