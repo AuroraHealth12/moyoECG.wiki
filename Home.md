@@ -8,9 +8,6 @@ Hardware Components
 
 ![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/5a6c6f1a-3722-42c1-af5f-f8013847c942)
 
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/9310f53e-99c9-4768-a517-464e18d556c9)
-
-![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/39795dbd-01c2-48b1-8d53-14bcff2932bc)
 
 
 Shchematics 
@@ -18,6 +15,9 @@ Shchematics
 
 ![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/2682d8a4-58ee-4e82-b5a0-28c32cb0b32a)
 
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/9310f53e-99c9-4768-a517-464e18d556c9)
+
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/39795dbd-01c2-48b1-8d53-14bcff2932bc)
 
 Real life use images of the device: 
 
