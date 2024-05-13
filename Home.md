@@ -10,6 +10,9 @@ Shchematics
 
 ![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/8d53b842-10b4-42b4-a9c9-63cb57fda566)
 
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/ee2a27d5-7056-4173-a5b7-acc43806f97c)
+
+![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/ce635a6b-ba1d-4529-9fe0-7a23d359c704)
 
 
 Real life use images of the device: 
