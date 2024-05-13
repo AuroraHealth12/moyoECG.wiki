@@ -4,8 +4,8 @@ Welcome to the moyoECG wiki!
 
 Tech stack 
 
-![Tech stack](https://github.com/AuroraHealth12/moyoECG/assets/142400822/14f043cc-2f0c-4459-bc62-844186e55948)
 
+![Tech stack ](https://github.com/AuroraHealth12/moyoECG/assets/142400822/dbeb4cdc-4786-45b8-b251-b743cd5a4edc)
 
 
 
