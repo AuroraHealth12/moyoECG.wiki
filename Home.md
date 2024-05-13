@@ -1,6 +1,6 @@
 Welcome to the moyoECG wiki!
 
-
+**Detailed diagram of the hardware we are developing. Include block diagrams of overall system architecture, hardware schematics, images of your system, and detailed drawings and descriptions.**
 
 ![image](https://github.com/AuroraHealth12/moyoECG/assets/142400822/47105a6f-c663-4ac3-aba4-c4f1c247b40d)
 
